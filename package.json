@@ -1,0 +1,9 @@
+{
+  "name": "wedding-host-mobile-console",
+  "version": "2.86.0",
+  "private": true,
+  "description": "GitHub-ready static site package for the mobile console HTML app.",
+  "scripts": {
+    "preview": "python3 -m http.server 8080"
+  }
+}
